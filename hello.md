@@ -4640,4 +4640,8 @@ Esto es una prueba en local
 - akaa7z
 - diego-mgm09
 - raromrol
-- Nahuel-autoserv-nahuel
+- rostngt
+- angeljimenezramos
+- javihacks80
+- stevenmondragon23
+- autoserv-nahuel
