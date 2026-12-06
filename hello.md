@@ -4638,5 +4638,9 @@ Esto es una prueba en local
 - PhonCodeDesktop
 - RonyMV07
 - akaa7z
+- diego-mgm09
+- raromrol
+- rostngt
+- angeljimenezramos
+- javihacks80
 - stevenmondragon23
-
