@@ -4645,4 +4645,7 @@ Esto es una prueba en local
 - javihacks80
 - stevenmondragon23
 - autoserv-nahuel
-- joseLuis
+- ing-alvarodominguez
+- AntonioLive8166
+- Sebitanick10
+- Jose-Luis-Lanza
