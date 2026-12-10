@@ -4643,4 +4643,11 @@ Esto es una prueba en local
 - rostngt
 - angeljimenezramos
 - javihacks80
+- stevenmondragon23
+- autoserv-nahuel
+- ing-alvarodominguez
+- AntonioLive8166
+- Sebitanick10
+- Jose-Luis-Lanza
+- AlanUreta
 - beimar-creador
