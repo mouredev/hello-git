@@ -4651,3 +4651,4 @@ Esto es una prueba en local
 - Jose-Luis-Lanza
 - AlanUreta
 - beimar-creador
+- BaeZard
