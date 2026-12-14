@@ -4652,3 +4652,4 @@ Esto es una prueba en local
 - AlanUreta
 - beimar-creador
 - BaeZard
+- alexdiezg
