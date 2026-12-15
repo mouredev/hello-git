@@ -1,4 +1,4 @@
-> ### Si estás participando en el curso. Haz un fork del proyecto y añade tu usuario de GitHub en una nueva línea
+> ### Si estás participando en el curso, haz un fork del proyecto y añade tu usuario de GitHub en una nueva línea al final del listado.
 >
 > _Así practicarás un flujo completo de trabajo en Git y GitHub_
 
@@ -4655,3 +4655,4 @@ Esto es una prueba en local
 - alexdiezg
 - sarach-victoria
 - TadeoAraujoFigueroa
+- Kevin-Daniel-Delgado-Caballero
