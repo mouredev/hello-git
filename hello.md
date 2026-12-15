@@ -4654,3 +4654,4 @@ Esto es una prueba en local
 - BaeZard
 - alexdiezg
 - sarach-victoria
+- TadeoAraujoFigueroa
