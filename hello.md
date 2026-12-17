@@ -4656,4 +4656,5 @@ Esto es una prueba en local
 - sarach-victoria
 - TadeoAraujoFigueroa
 - Kevin-Daniel-Delgado-Caballero
-- kasaneandy
+- kasaneand
+- daalcesa02-coder
