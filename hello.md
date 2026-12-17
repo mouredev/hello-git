@@ -4657,4 +4657,8 @@ Esto es una prueba en local
 - TadeoAraujoFigueroa
 - Kevin-Daniel-Delgado-Caballero
 - kasaneandy
-- danimance81
+- Metreburns666
+- LinkGuini
+- daalcesa02-coder
+- urddatabase
+- danimance81-bot
