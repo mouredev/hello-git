@@ -4664,3 +4664,4 @@ Esto es una prueba en local
 - danimance81-bot
 - jghc69
 - samtrev007
+- Samuel-no-deluque
