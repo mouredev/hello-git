@@ -6,7 +6,6 @@ Esto es una prueba en local
 
 - mouredev
 - braismoure
-- lamasfelipe 
 - Abiezerk
 - davidgosp
 - agustinlopezdev
