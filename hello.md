@@ -4669,3 +4669,4 @@ Esto es una prueba en local
 - Samuel-no-deluque
 - SrJellyCat
 - daancrv
+- lamasfelipe
