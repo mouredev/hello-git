@@ -4669,3 +4669,4 @@ Esto es una prueba en local
 - SrJellyCat
 - daancrv
 - lamasfelipe
+- chrisvega33
