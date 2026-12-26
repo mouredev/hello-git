@@ -1,1 +1,0 @@
-Hola comunidad, soy Mario Valverde! 
