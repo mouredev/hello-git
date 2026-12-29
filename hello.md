@@ -4671,4 +4671,5 @@ Esto es una prueba en local
 - lamasfelipe
 - chrisvega33
 - MarioValverde98
--Lopjesus123
+- danielvami
+- Lopjesus123
